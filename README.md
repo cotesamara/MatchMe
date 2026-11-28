@@ -49,6 +49,7 @@
 
 
 ## What I learned
+Tailwind and FastAPI
 
 
 ## Outcomes
